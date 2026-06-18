@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reysean Policarpio | Portfolio</title>
+    <link rel="stylesheet" href="Page1.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+    <!-- navbar container -->
+    <nav class="navbar">
+    <a href="#home" class="nav-link active">Home</a> 
+    <a href="#about" class="nav-link">About</a>
+    <a href="#project" class="nav-link">Project</a>
+    <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="section home-section">
+        <div class="blob blob-top-right"></div>
+        <div class="blob blob-bottom-left"></div>
+        <div class="blob blob-bottom-right"></div>
+        <div class="home-content">
+    <div class="home-text">
+        <p class="home-label">MY</p>
+        <h1 class="home-title">PORTFOLIO</h1>
+            </div>
+
+                <div class="home-photo">
+    <p class="photo-label"></p>
+    <div class="photo-placeholder">
+        <img src="me.jpg" alt="Reysean Policarpio">
+    </div>
+</div>
+    </div>
+
+    <div class="home-footer">
+        <h2 class="home-name">Reysean Policarpio</h2>
+        <p class="home-role">Student Developer</p>
+    </div>
+    <div class="leaf-bg"></div>
+    </section>
+
+
+    <section id="about" class="section about-section">
+        <div class="blob blob-right"></div>
+            <div class="about-content">
+        <div class="about-text">
+            <h2 class="section-heading spaced">About Me</h2>
+                <p>I'm a student developer passionate about building meaningful digital experiences. I blend technical skills with creativity to craft applications that are both functional and visually engaging.</p>
+                <p>With a background spanning web development, mobile apps, and game design, I approach every project as a chance to push my problem-solving abilities further and contribute something valuable to the tech world.</p>
+        </div>
+    <div class="skills-content">
+        <div class="skills-list">
+        <h2 class="section-heading-bold">PERSONAL SKILLS</h2>
+        <ul>
+            <li><span class="skill-num">01.</span> Frontend Development</li>
+            <li><span class="skill-num">02.</span> Designing</li>
+            <li><span class="skill-num">03.</span> HTML/CSS</li>
+            <li><span class="skill-num">04.</span> JavaScript</li>
+            <li><span class="skill-num">05.</span> Python</li>
+            <li><span class="skill-num">06.</span> Java</li>
+            <li><span class="skill-num">07.</span> C#/C++</li>
+        </ul>
+    </div>
+    </div>
+</div>
+    <div class="leaf-bg"></div>
+    </section>
+
+
+        <section class="section awards-section">
+    <div class="awards-content">
+
+        <div class="awards-list">
+            <h2 class="section-heading-bold">AWARDS</h2>
+            <ul>
+                <li><span class="skill-num">01.</span> Tagisan ng Talino. STI College Fairview</li>
+                <li><span class="skill-num">02.</span> Best Capstone ICT</li>
+                <li><span class="skill-num">03.</span> Best Presenter</li>
+                <li><span class="skill-num">04.</span> Best Application</li>
+            </ul>
+        </div>
+
+        <div class="awards-slideshow">
+            <p class="photo-label">picture slide</p>
+            <div class="slideshow">
+                <!-- Slide 1 -->
+                <div class="slide active">
+                    <img src="awardsPIC/award1.png" alt="Tagisan ng Talino Award">
+                </div>
+                <!-- Slide 2 -->
+                <div class="slide">
+                    <img src="awardsPIC/award2.png" alt="Best Capstone ICT Award">
+                </div>
+                <!-- Slide 3 -->
+                <div class="slide">
+                    <img src="awardsPIC/award3.png" alt="Best Presenter Award">
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="slide">
+                    <img src="awardsPIC/award4.png" alt="Best Application Award">
+                </div>
+
+                <div class="slideshow-dots">
+                    <span class="dot active" onclick="goToSlide(0)"></span>
+                    <span class="dot" onclick="goToSlide(1)"></span>
+                    <span class="dot" onclick="goToSlide(2)"></span>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <div class="leaf-bg"></div>
+</section>
+
+    <!-- VISION & MISSION -->
+<section class="section vision-section">
+    <div class="vision-image">
+        </div>
+    </div>
+    <div class="vision-text">
+        <h2 class="section-heading spaced">Vision</h2>
+        <p>To innovate the digital landscape by developing cutting-edge applications and pioneering a new programming language, while continuously elevating my technical expertise and mastering the art of software engineering.</p>
+        <h2 class="section-heading spaced" style="margin-top: 2.5rem;">Mission</h2>
+        <p>To contribute meaningful, innovative systems to the tech world through relentless self-improvement, continuous learning, and the practical application of advanced coding skills.</p>
+    </div>
+</section>
+
+    <!-- EDUCATION -->
+<section class="section education-section">
+    <div class="blob blob-top-left"></div>
+    <div class="education-content">
+    <div class="education-text">
+        <h2 class="section-heading-bold">Education</h2>
+        <div class="edu-item">
+            <h3>Technological Institute of the Philippines</h3>
+            <p class="edu-desc">College — Bachelor of Science in Computer Engineering</p>
+        </div>
+        <div class="edu-item">
+            <h3>STI College Fairview</h3>
+            <p class="edu-desc">Senior High School — ICT Strand</p>
+        </div>
+        <div class="edu-item">
+            <h3>St. Anthony Learning Institute of Quezon City, Inc. Main Campus (SALIQC)</h3>
+            <p class="edu-desc">Junior High School</p>
+        </div>
+    </div>
+</div>
+    <div class="leaf-bg"></div>
+</section>
+
+    <!-- PROJECTS -->
+        <section id="project" class="section project-section">
+
+    <!-- Project 01 -->
+<div class="project-card">
+<div class="project-tech">
+    Visual Studio Code: JAVASCRIPT | HTML | CSS | TILED
+</div>
+<div class="project-inner">
+
+    <!-- Project Information -->
+    <div class="project-info">
+    <h2 class="project-num spaced">P r o j e c t 0 1</h2>
+    <h3 class="project-title">
+        Code Hunt: Web Based Coding Adventure Game
+    </h3>
+    <p class="project-sub">Project Overview</p>
+    <p>
+        Code Hunt is a web-based educational game concept that combines
+        adventure gameplay with coding practice. The project was designed
+        to help aspiring developers improve their debugging and
+        problem-solving skills in an engaging and interactive way. I made this game way back grade 11 and it was my first time creating a game. 
+        The game is built using HTML, CSS, and JavaScript, with a focus on creating an immersive experience for players while they learn to code.
+    </p>
+        <p class="project-sub" style="margin-top:1rem;">
+        How It Works
+        </p>
+    <p>
+        Players navigate through a virtual map and explore different
+        areas. When they step on specific collision points, a pop-up
+        challenge appears containing a code snippet with bugs or errors.
+        To proceed, players must analyze the code, identify the issue,
+        and submit a corrected solution. Successfully solving challenges
+        allows players to continue exploring the game world and earn
+        rewards.
+    </p>
+    <a href="https://code-hunttt.vercel.app/index.html" target="_blank">
+        Link of the Game
+
+    </a>
+</div>
+
+    <!-- Project Images -->
+    <div class="project-images">
+    <div class="proj-img-col">
+        <p class="img-label">example 01</p>
+        <a href="project1PIC/javagame1.png" target="_blank">
+            <div class="photo-placeholder proj">
+            <img
+                src="project1PIC/javagame1.png"alt="Code Hunt Screenshot 1"/>
+        </div>
+        </a>
+    </div>
+
+    <div class="proj-img-col">
+        <p class="img-label">example 02</p>
+        <a href="project1PIC/javagame2.png" target="_blank">
+            <div class="photo-placeholder proj">
+            <img
+                src="project1PIC/javagame2.png"
+                alt="Code Hunt Screenshot 2"/>
+            </div>
+        </a>
+        <p class="img-label" style="margin-top:1.2rem;"> example 03</p>
+        <a href="project1PIC/javagame3.png" target="_blank">
+            <div class="photo-placeholder proj">
+            <img
+            src="project1PIC/javagame3.png" alt="Code Hunt Screenshot 3"
+            />
+            </div>
+        </a>
+    </div>
+    </div>
+</div>
+<p class="work-tag">work with honesty</p>
+</div>
+
+
+
+    <!-- Project 02 -->
+    <div class="project-card">
+        <div class="project-tech">Android Studio: JAVA | XML</div>
+    <div class="project-inner">
+        <div class="project-info">
+            <h2 class="project-num spaced">P r o j e c t 0 2</h2>
+            <h3 class="project-title">Beyond The Lens: Is a Application for android</h3>
+            <p class="project-sub">Project Overview</p>
+            <p>This application is designed to help users find photographers based on their needs and preferences. Through the app, users can explore different photographers and view their portfolios to see their previous works and photography styles.</p>
+            <p>The platform also includes a contact feature that allows users to directly communicate with photographers. This makes it easier to discuss ideas, ask questions, and plan photo sessions in a more convenient and organized way.</p>
+            <p>Overall, the app aims to connect clients and photographers in one place, making it simple to discover talent, evaluate portfolios, and start professional collaborations.</p>
+        </div>
+         <div class="project-images">
+    <div class="proj-img-col">
+        <p class="img-label">example 01</p>
+        <a href="project2PIC/pic1.png" target="_blank">
+            <div class="photo-placeholder proj">
+            <img
+                src="project2PIC/pic1.png"alt="Code Hunt Screenshot 1"/>
+        </div>
+        </a>
+    </div>
+
+    <div class="proj-img-col">
+        <p class="img-label">example 02</p>
+        <a href="project2PIC/pic2.png" target="_blank">
+            <div class="photo-placeholder proj">
+            <img
+                src="project2PIC/pic2.png"
+                alt="Code Hunt Screenshot 2"/>
+            </div>
+        </a>
+        <p class="img-label" style="margin-top:1.2rem;"> example 03</p>
+        <a href="project2PIC/pic3.png" target="_blank">
+            <div class="photo-placeholder proj">
+            <img
+            src="project2PIC/pic3.png" alt="Code Hunt Screenshot 3"
+            />
+            </div>
+        </a>
+    </div>
+    </div>
+</div>
+        <p class="work-tag">work with honesty</p>
+    </div>
+
+
+
+<section id="contact" class="section contact-section">
+    <div class="blob blob-top-right small"></div>
+    <div class="blob blob-bottom-left small"></div>
+    <h2 class="contact-title">Contact</h2>
+    <div class="contact-grid">
+    <div class="contact-item">
+        <h3>Phone</h3>
+        <p>09946617530</p>
+        </div>
+    <div class="contact-item">
+        <h3>Website</h3>
+        <p>www.reallygreatsite.com</p>
+        </div>
+    <div class="contact-item">
+        <h3>Social Media</h3>
+        <p>@Reysean Policarpio</p>
+        </div>
+                <div class="contact-item">
+            <h3>Gmail</h3>
+            <p>policarpioreysean@gmail.com</p>
+        </div>
+            <div class="contact-item">
+        <h3>Github</h3>
+        <p>policarpioreysean</p>
+    </div>
+</div>
+    <div class="leaf-bg"></div>
+</section>
+
+    <!-- Javarice-->
+<script>
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(s => {
+        if (window.scrollY >= s.offsetTop - 80) current = s.id;
+        });
+        navLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === '#' + current);
+        });
+    });
+
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+
+    function goToSlide(n) {
+        slides[currentSlide].classList.remove('active');
+        dots[currentSlide].classList.remove('active');
+        currentSlide = n;
+        slides[currentSlide].classList.add('active');
+        dots[currentSlide].classList.add('active');
+    }
+
+    setInterval(() => goToSlide((currentSlide + 1) % slides.length), 3000);
+</script>
+
+</body>
+</html>
